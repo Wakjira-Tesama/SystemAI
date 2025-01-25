@@ -9,3 +9,4 @@
 [2025-01-23 21:53:55] Commit #6: fix: correct styling issues on mobile
 [2025-01-23 11:25:54] Commit #7: feat: implement file upload feature
 [2025-01-24 19:21:00] Commit #8: feat: create dropdown menu component
+[2025-01-25 15:30:52] Commit #9: fix: correct z-index stacking order
