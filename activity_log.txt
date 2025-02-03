@@ -25,3 +25,4 @@
 [2025-02-01 18:19:52] Commit #22: feat: implement file upload feature
 [2025-02-03 19:10:06] Commit #23: fix: correct API endpoint paths
 [2025-02-03 10:21:59] Commit #24: test: implement integration tests
+[2025-02-03 21:22:27] Commit #25: feat: add image gallery component
