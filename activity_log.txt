@@ -31,3 +31,4 @@
 [2025-02-06 21:03:45] Commit #28: feat: implement search functionality
 [2025-02-06 14:00:01] Commit #29: feat: create modal dialog component
 [2025-02-07 10:37:25] Commit #30: feat: add new component structure
+[2025-02-07 12:07:00] Commit #31: fix: correct z-index stacking order
