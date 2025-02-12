@@ -45,3 +45,4 @@
 [2025-02-11 10:47:03] Commit #42: fix: resolve navigation bug
 [2025-02-12 15:09:31] Commit #43: style: add hover effects
 [2025-02-12 19:01:20] Commit #44: fix: correct styling issues on mobile
+[2025-02-12 15:24:39] Commit #45: fix: correct API endpoint paths
