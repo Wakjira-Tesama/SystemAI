@@ -49,3 +49,4 @@
 [2025-02-14 17:54:13] Commit #46: feat: implement dark mode toggle
 [2025-02-16 20:21:46] Commit #47: fix: handle null values in data processing
 [2025-02-16 08:37:46] Commit #48: test: implement integration tests
+[2025-02-17 11:40:15] Commit #49: chore: add environment variables
