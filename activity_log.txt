@@ -53,3 +53,4 @@
 [2025-02-17 14:44:45] Commit #50: feat: add loading spinner component
 [2025-02-18 17:57:18] Commit #51: test: add unit tests for components
 [2025-02-18 17:27:24] Commit #52: chore: update package.json scripts
+[2025-02-18 21:19:13] Commit #53: refactor: reorganize folder structure
