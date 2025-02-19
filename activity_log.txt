@@ -54,3 +54,4 @@
 [2025-02-18 17:57:18] Commit #51: test: add unit tests for components
 [2025-02-18 17:27:24] Commit #52: chore: update package.json scripts
 [2025-02-18 21:19:13] Commit #53: refactor: reorganize folder structure
+[2025-02-19 15:49:30] Commit #54: chore: configure build settings
