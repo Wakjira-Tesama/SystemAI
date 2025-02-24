@@ -65,3 +65,4 @@
 [2025-02-23 20:05:27] Commit #62: chore: update dependencies
 [2025-02-23 16:24:01] Commit #63: refactor: improve code readability
 [2025-02-23 11:31:52] Commit #64: feat: add notification system
+[2025-02-24 13:06:11] Commit #65: fix: correct API endpoint paths
