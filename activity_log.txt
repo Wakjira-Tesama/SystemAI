@@ -93,3 +93,4 @@
 [2025-03-12 13:25:47] Commit #90: fix: handle edge case in form submission
 [2025-03-12 13:47:39] Commit #91: feat: add responsive navigation menu
 [2025-03-13 18:03:32] Commit #92: fix: resolve memory leak in component
+[2025-03-13 13:29:24] Commit #93: refactor: reorganize folder structure
