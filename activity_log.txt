@@ -98,3 +98,4 @@
 [2025-03-14 11:34:33] Commit #95: style: add hover effects
 [2025-03-14 15:52:17] Commit #96: fix: correct API endpoint paths
 [2025-03-15 15:54:18] Commit #97: chore: update package.json scripts
+[2025-03-15 14:12:07] Commit #98: fix: handle async operation errors
