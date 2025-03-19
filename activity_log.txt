@@ -103,3 +103,4 @@
 [2025-03-16 22:10:07] Commit #100: feat: create dropdown menu component
 [2025-03-17 14:37:02] Commit #101: refactor: improve code readability
 [2025-03-18 21:47:50] Commit #102: perf: reduce bundle size
+[2025-03-19 20:59:30] Commit #103: chore: update package.json scripts
