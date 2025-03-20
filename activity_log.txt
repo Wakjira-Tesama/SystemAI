@@ -106,3 +106,4 @@
 [2025-03-19 20:59:30] Commit #103: chore: update package.json scripts
 [2025-03-19 16:28:43] Commit #104: docs: document API integration
 [2025-03-19 19:47:42] Commit #105: perf: optimize image loading
+[2025-03-20 16:47:13] Commit #106: fix: correct API endpoint paths
