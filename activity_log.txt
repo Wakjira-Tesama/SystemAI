@@ -109,3 +109,4 @@
 [2025-03-20 16:47:13] Commit #106: fix: correct API endpoint paths
 [2025-03-20 20:11:14] Commit #107: style: add hover effects
 [2025-03-20 14:55:56] Commit #108: style: improve typography
+[2025-03-21 22:39:47] Commit #109: fix: correct styling issues on mobile
