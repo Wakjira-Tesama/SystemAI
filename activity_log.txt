@@ -114,3 +114,4 @@
 [2025-03-22 09:53:59] Commit #111: fix: correct styling issues on mobile
 [2025-03-22 16:54:15] Commit #112: feat: create dropdown menu component
 [2025-03-23 16:33:15] Commit #113: feat: add pagination component
+[2025-03-25 15:59:14] Commit #114: chore: update package.json scripts
