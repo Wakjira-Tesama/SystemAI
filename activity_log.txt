@@ -141,3 +141,4 @@
 [2025-04-10 15:21:45] Commit #138: refactor: improve code readability
 [2025-04-11 11:47:40] Commit #139: feat: create modal dialog component
 [2025-04-11 08:04:16] Commit #140: fix: handle null values in data processing
+[2025-04-11 16:33:58] Commit #141: style: add hover effects
