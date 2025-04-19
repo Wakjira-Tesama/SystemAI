@@ -156,3 +156,4 @@
 [2025-04-18 13:37:20] Commit #153: docs: add component usage examples
 [2025-04-18 09:52:50] Commit #154: feat: add loading spinner component
 [2025-04-19 14:24:19] Commit #155: fix: resolve navigation bug
+[2025-04-19 18:51:30] Commit #156: style: improve typography
