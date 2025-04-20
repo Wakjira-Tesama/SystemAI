@@ -159,3 +159,4 @@
 [2025-04-19 18:51:30] Commit #156: style: improve typography
 [2025-04-20 16:03:30] Commit #157: docs: add component usage examples
 [2025-04-20 10:03:47] Commit #158: fix: correct API endpoint paths
+[2025-04-20 20:35:18] Commit #159: fix: resolve navigation bug
