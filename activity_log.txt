@@ -193,3 +193,4 @@
 [2025-05-15 11:49:19] Commit #190: feat: add pagination component
 [2025-05-16 18:55:33] Commit #191: fix: correct API endpoint paths
 [2025-05-16 14:00:15] Commit #192: feat: add loading spinner component
+[2025-05-18 15:20:38] Commit #193: style: update color scheme
