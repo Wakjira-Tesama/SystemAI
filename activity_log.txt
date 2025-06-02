@@ -214,3 +214,4 @@
 [2025-05-31 16:25:42] Commit #211: style: improve form input styling
 [2025-05-31 16:35:01] Commit #212: feat: implement form validation
 [2025-05-31 16:30:31] Commit #213: refactor: improve code readability
+[2025-06-02 17:00:34] Commit #214: test: add unit tests for components
