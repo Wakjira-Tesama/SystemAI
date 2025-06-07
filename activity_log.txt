@@ -222,3 +222,4 @@
 [2025-06-06 17:23:10] Commit #219: perf: optimize image loading
 [2025-06-06 15:13:10] Commit #220: perf: reduce bundle size
 [2025-06-06 14:20:52] Commit #221: feat: implement file upload feature
+[2025-06-07 17:45:17] Commit #222: fix: correct styling issues on mobile
