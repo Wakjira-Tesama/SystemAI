@@ -231,3 +231,4 @@
 [2025-06-11 13:46:36] Commit #228: style: enhance button styles
 [2025-06-12 08:05:20] Commit #229: fix: correct styling issues on mobile
 [2025-06-12 12:38:10] Commit #230: feat: create reusable button component
+[2025-06-14 15:08:06] Commit #231: style: improve typography
