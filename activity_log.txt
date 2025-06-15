@@ -232,3 +232,4 @@
 [2025-06-12 08:05:20] Commit #229: fix: correct styling issues on mobile
 [2025-06-12 12:38:10] Commit #230: feat: create reusable button component
 [2025-06-14 15:08:06] Commit #231: style: improve typography
+[2025-06-15 13:20:21] Commit #232: test: add unit tests for components
