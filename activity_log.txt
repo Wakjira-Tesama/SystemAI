@@ -279,3 +279,4 @@
 [2025-07-13 09:38:58] Commit #276: fix: correct z-index stacking order
 [2025-07-13 21:46:03] Commit #277: fix: correct styling issues on mobile
 [2025-07-14 11:54:24] Commit #278: chore: add environment variables
+[2025-07-17 20:39:17] Commit #279: feat: add loading spinner component
