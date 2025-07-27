@@ -291,3 +291,4 @@
 [2025-07-25 13:43:15] Commit #288: feat: implement dark mode toggle
 [2025-07-26 18:03:36] Commit #289: fix: resolve cross-browser compatibility issue
 [2025-07-26 13:57:35] Commit #290: chore: add environment variables
+[2025-07-27 22:47:41] Commit #291: refactor: extract utility functions
