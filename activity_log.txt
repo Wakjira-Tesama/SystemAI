@@ -307,3 +307,4 @@
 [2025-08-02 20:19:02] Commit #304: fix: correct styling issues on mobile
 [2025-08-02 11:32:03] Commit #305: chore: add environment variables
 [2025-08-03 16:13:02] Commit #306: test: add unit tests for components
+[2025-08-03 12:00:13] Commit #307: refactor: extract utility functions
