@@ -311,3 +311,4 @@
 [2025-08-04 16:41:35] Commit #308: refactor: improve code readability
 [2025-08-04 21:16:34] Commit #309: perf: optimize image loading
 [2025-08-04 15:13:50] Commit #310: style: enhance button styles
+[2025-08-06 08:17:32] Commit #311: chore: add environment variables
