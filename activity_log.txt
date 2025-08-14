@@ -324,3 +324,4 @@
 [2025-08-13 17:49:26] Commit #321: perf: implement lazy loading
 [2025-08-14 08:34:01] Commit #322: fix: resolve navigation bug
 [2025-08-14 14:04:51] Commit #323: chore: configure linting rules
+[2025-08-14 17:23:44] Commit #324: fix: correct API endpoint paths
