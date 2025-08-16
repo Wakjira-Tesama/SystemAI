@@ -326,3 +326,4 @@
 [2025-08-14 14:04:51] Commit #323: chore: configure linting rules
 [2025-08-14 17:23:44] Commit #324: fix: correct API endpoint paths
 [2025-08-15 13:19:12] Commit #325: chore: update dependencies
+[2025-08-16 20:56:36] Commit #326: docs: add component usage examples
