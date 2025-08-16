@@ -327,3 +327,4 @@
 [2025-08-14 17:23:44] Commit #324: fix: correct API endpoint paths
 [2025-08-15 13:19:12] Commit #325: chore: update dependencies
 [2025-08-16 20:56:36] Commit #326: docs: add component usage examples
+[2025-08-16 21:43:47] Commit #327: fix: handle null values in data processing
