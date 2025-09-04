@@ -360,3 +360,4 @@
 [2025-09-03 16:22:38] Commit #357: fix: resolve navigation bug
 [2025-09-04 19:50:04] Commit #358: perf: optimize image loading
 [2025-09-04 16:28:20] Commit #359: perf: cache API responses
+[2025-09-04 10:41:51] Commit #360: chore: add environment variables
