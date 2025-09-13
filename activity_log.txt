@@ -377,3 +377,4 @@
 [2025-09-12 19:40:37] Commit #374: feat: add pagination component
 [2025-09-12 15:16:22] Commit #375: feat: create modal dialog component
 [2025-09-12 20:41:34] Commit #376: feat: add image gallery component
+[2025-09-13 18:22:05] Commit #377: perf: reduce bundle size
