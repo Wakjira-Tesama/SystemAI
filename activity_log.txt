@@ -402,3 +402,4 @@
 [2025-09-29 14:18:24] Commit #399: perf: implement lazy loading
 [2025-09-29 18:06:19] Commit #400: chore: update dependencies
 [2025-09-29 10:46:13] Commit #401: feat: implement file upload feature
+[2025-09-30 20:15:13] Commit #402: fix: correct API endpoint paths
