@@ -420,3 +420,4 @@
 [2025-10-07 17:57:00] Commit #417: chore: configure linting rules
 [2025-10-07 18:11:40] Commit #418: test: add form validation tests
 [2025-10-11 19:10:42] Commit #419: fix: correct API endpoint paths
+[2025-10-14 12:24:39] Commit #420: fix: correct styling issues on mobile
