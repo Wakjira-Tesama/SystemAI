@@ -505,3 +505,4 @@
 [2025-11-30 20:41:46] Commit #502: feat: implement search functionality
 [2025-12-01 22:02:25] Commit #503: style: update color scheme
 [2025-12-02 18:52:49] Commit #504: fix: handle edge case in form submission
+[2025-12-02 20:33:28] Commit #505: chore: update package.json scripts
